@@ -1,0 +1,32 @@
+{
+ "name": "Kurir Nusa 3D — Simulator Kurir",
+ "short_name": "Kurir Nusa 3D",
+ "lang": "id",
+ "description": "Simulator kurir 3D: terima order paket & makanan, gas keliling kota hidup, antar cepat sebelum waktu habis, kumpulkan tip, upgrade motor.",
+ "display": "standalone",
+ "orientation": "portrait",
+ "scope": ".",
+ "start_url": ".",
+ "theme_color": "#0b2740",
+ "background_color": "#79b5d9",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
